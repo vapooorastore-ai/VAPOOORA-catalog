@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAPOOORA</title>
+    <!-- Fuente creativa desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            padding: 20px; 
+            background: linear-gradient(135deg, #f4f4f4, #e0f7fa); 
+        }
+        /* Barra superior animada */
+        .banner {
+            width: 100%;
+            background: #2e003e;
+            color: white;
+            padding: 10px 0;
+            font-weight: bold;
+            font-size: 18px;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        .banner span {
+            display: inline-block;
+            white-space: nowrap;
+            animation: mover 15s linear infinite;
+        }
+        @keyframes mover {
+            0% { transform: translateX(100%); opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateX(-100%); opacity: 0; }
+        }
+
+        .catalogo { max-width: 1200px; margin: 80px auto 0 auto; }
+        h1 { 
+            text-align: center; 
+            font-family: 'Rubik Wet Paint', cursive; 
+            color: #2e003e; 
+            margin-bottom: 40px; 
+            font-size: 48px; 
+            font-weight: 300; 
+            text-shadow: 3px 3px 6px rgba(128,0,128,0.6); 
+            transform: rotate(-1deg); 
+        }
+        .producto { 
+            background: white; 
+            border-radius: 12px; 
+            padding: 20px; 
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+            position: relative;
+        }
+        .producto:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 10px 18px rgba(128,0,128,0.3); 
+        }
+        .imagen { 
+            width: 100%; 
+            height: 300px; 
+            background: #ddd; 
+            border-radius: 8px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin-bottom: 10px; 
+            overflow: hidden; /* evita que la imagen se salga */
+        }
+        .imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* ajusta la imagen al cuadro */
+            border-radius: 8px;
+        }
+        .modelo {
+            font-size: 16px;
+            font-weight: bold;
+            color: #4a148c;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .sabores { margin: 15px 0; }
+        .sabores h3 { 
+            margin: 0 0 10px 0; 
+            color: #4a148c; 
+            font-size: 14px; /* más chica la letra */
+        }
+        .sabor { 
+            display: inline-block; 
+            background: #d1c4e9; 
+            padding: 6px 12px; 
+            margin: 5px; 
+            border-radius: 20px; 
+            font-size: 14px; 
+            color: #2e003e; 
+            font-weight: bold; 
+        }
+        .precio { 
+            font-size: 26px; 
+            font-weight: bold; 
+            color: #4a148c; 
+            margin: 10px 0; 
+        }
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 25px; 
+        }
+        /* Sección de puntos de entrega */
+        .puntos {
+            margin-top: 50px;
+            background: #2e003e;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .puntos h2 {
+            margin: 0 0 15px 0;
+            font-size: 24px;
+            text-align: center;
+        }
+        .puntos ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        .puntos li {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Línea superior animada -->
+    <div class="banner">
+        <span>!!! Escríbenos tu pedido por Instagram !!! &nbsp; !!! Escríbenos tu pedido por Instagram !!! &nbsp; !!! Escríbenos tu pedido por Instagram !!!</span>
+    </div>
+
+    <div class="catalogo">
+        <h1>VAPOOORA</h1>
+        <div class="grid">
+            <div class="producto">
+                <div class="imagen"><img src="imagenes/wakaoptimus.png" alt="Producto 1"></div>
+                <div class="modelo">Waka Optimus 100k</div>
+                <div class="sabores">
+                    <h3>Sabores disponibles:</h3>
+                    <span class="sabor">Peach Blue Raspberry</span>
+                </div>
+                <div class="precio">$650.00</div>
+            </div>
+            <div class="producto">
+                <div class="imagen"><img src="imagenes/maskking.png" alt="Producto 2"></div>
+                <div class="modelo">Maskking Extre 100k</div>
+                <div class="sabores">
+                    <h3>Sabores disponibles:</h3>
+                    <span class="sabor">Watermelon Ice</span>
+                </div>
+                <div class="precio">$550.00</div>
+            </div>
+            <div class="producto">
+                <div class="imagen"><img src="imagenes/wakablast.jpeg" alt="Producto 3"></div>
+                <div class="modelo">Waka Blast 36k</div>
+                <div class="sabores">
+                    <h3>Sabores disponibles:</h3>
+                    <span class="sabor">Cherry bomb</span>
+                </div>
+                <div class="precio">$500.00</div>
+            </div>
+            <div class="producto">
+                <div class="imagen"><img src="imagenes/wakablade.jpeg" alt="Producto 4"></div>
+                <div class="modelo">Waka Blade 33k</div>
+                <div class="sabores">
+                    <h3>Sabores disponibles:</h3>
+                    <span class="sabor">Watermelon Mint</span>
+                </div>
+                <div class="precio">$420.00</div>
+            </div>
+            <div class="producto">
+                <div class="imagen"><img src="imagenes/wakatitan.png" alt="Producto 5"></div>
+                <div class="modelo">Waka Titán 30k</div>
+                <div class="sabores">
+                    <h3>Sabores disponibles:</h3>
+                    <span class="sabor">Peach Mango Watermelon</span>
+                    <span class="sabor">Blueberry Splash</span>
+                </div>
+                <div class="precio">$400.00</div>
+            </div>
+        </div>
+
+        <!-- Sección de puntos de entrega -->
+        <div class="puntos">
+            <h2>📍 Puntos de Entrega</h2>
+            <ul>
+                <li>📍 Módulo Azúl</li>
+                <li>📍 Plaza Párque</li>
+                <li>📍 El Llano</li>
+                <li>📍 Parque Central Xoxo</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
